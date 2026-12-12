@@ -26,4 +26,4 @@ Head over to the **[Releases](../../releases)** page to download the latest Ultr
 
 ## 💬 Community & Support
 Found a bug, need help flashing, or want to stay updated on new releases? Join our Telegram group:
-- **Telegram (`UltraUI | ROM`)**: [Join Here](YOUR_TELEGRAM_LINK_HERE)
+- **Telegram (`UltraUI | ROM`)**: [Join Here](https://t.me/+1xXDgh_7mfA5OTBl)
